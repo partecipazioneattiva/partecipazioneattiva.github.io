@@ -1,6 +1,11 @@
 {
   "voci": [
     {
+      "emoji": "📺",
+      "tema": "WEBTV",
+      "testo": "PA Web TV apre uno spazio ad associazioni, gruppi civici e singole persone: raccontate il vostro lavoro"
+    },
+    {
       "emoji": "🤝",
       "tema": "INCONTRI",
       "testo": "V Assemblea di Autonomie e Ambiente a Roma: il resoconto e il video con l’intervento di Spanu"
@@ -9,11 +14,6 @@
       "emoji": "📡",
       "tema": "SERVIZIO PUBBLICO",
       "testo": "RAI e voto libero: le note di Spanu e di Oliva de Conciliis dopo l’incontro del 12 novembre"
-    },
-    {
-      "emoji": "🎬",
-      "tema": "WEBTV",
-      "testo": "«Popolo sovrano»: Antonio Cristiano da Piazza Cavour, a Napoli"
     },
     {
       "emoji": "🐝",

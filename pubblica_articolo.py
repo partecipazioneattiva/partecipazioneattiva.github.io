@@ -2455,7 +2455,49 @@ BODY_ASSEMBLEA_AEA = r'''<p>Si &egrave; tenuta <strong>venerd&igrave; 13 novembr
 <p><a class="btn-iscr" href="index.html#iscriviti" style="display:inline-block;padding:13px 28px;border-radius:50px;font-weight:700;text-decoration:none;margin:4px 8px 4px 0">Iscriviti, &egrave; gratis</a> <a href="mappa.html" style="display:inline-block;padding:13px 28px;border-radius:50px;font-weight:700;text-decoration:none;margin:4px 0;border:2px solid #9c5b00;color:#9c5b00">Vai alla Mappa</a></p>
 '''
 
+BODY_WEBTV_INVITO = r'''<p>Tante persone si impegnano ogni giorno per il proprio territorio. Alcune lo fanno in gruppo, altre portano avanti da sole una battaglia che serve a tutti. Eppure troppo spesso chi lavora per il bene comune fatica a farsi ascoltare, e a pochi chilometri di distanza si affrontano gli stessi problemi senza conoscersi.</p>
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:18px 0;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.12)"><iframe src="https://www.youtube-nocookie.com/embed/4tqF8N7LcR0?rel=0" title="PA Web TV: un invito a chi lavora per il bene comune" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe></div>
+<p><a href="https://youtu.be/4tqF8N7LcR0" target="_blank" rel="noopener" style="color:#9c5b00;font-weight:700">Guarda il video su YouTube &rarr;</a></p>
+
+<h2>Perch&eacute; nasce questa iniziativa</h2>
+<p>Ci sono associazioni, gruppi civici e singole persone che ogni giorno si occupano della propria comunit&agrave;: ma lo fanno spesso senza che nessuno li ascolti e senza sapere che altri, a poca distanza, stanno affrontando le stesse difficolt&agrave;. Un luogo dove raccontarsi e ascoltarsi serve a questo: a farsi conoscere, a scoprire di non essere soli e, quando c&rsquo;&egrave; un obiettivo comune, a unire le forze per far sentire la propria voce.</p>
+
+<h2>Uno spazio come l&rsquo;agor&agrave;</h2>
+<p>Per questo PA Web TV, la web TV di Partecipazione Attiva, mette a disposizione uno spazio. Pensatelo come un&rsquo;agor&agrave;, la piazza dove i cittadini dell&rsquo;antica Grecia si incontravano e prendevano la parola.</p>
+
+<h2>Chi pu&ograve; partecipare</h2>
+<p>Associazioni, gruppi civici e singole persone, anche chi porta avanti da solo una battaglia a beneficio di tutti. Siete voi a scegliere che cosa raccontare: il lavoro di ogni giorno, un progetto da far conoscere, una battaglia in corso, sul territorio o a livello nazionale. Lo spazio &egrave; apartitico e aperto a tutti.</p>
+
+<h2>Come partecipare</h2>
+<p>Scriveteci dalla sezione <a href="index.html#contatti">Contatti</a> del sito, indicando chi siete e che cosa vorreste raccontare. Ci sentiremo per concordare insieme la puntata. Dovunque siate, questo spazio &egrave; anche vostro.</p>
+
+<p><small>Illustrazioni e voce del video sono generate con l&rsquo;intelligenza artificiale. Voce: ElevenLabs.</small></p>'''
+
+
 ART = {
+  'slug'         : 'pa-web-tv-invito-a-tutti.html',
+  'autore'       : 'pa',
+  'data_iso'     : '2026-12-02',
+  'data_human'   : '2 dicembre 2026',
+  'data_badge'   : '2 DICEMBRE 2026',
+  'lettura_min'  : 2,
+  'categoria_hero': '\U0001F4FA WebTV',
+  'og_image'     : 'images/anteprime/pa-web-tv-invito-a-tutti-anteprima.jpg',
+  'h1'           : 'PA Web TV: uno spazio per chi lavora per il bene comune',
+  'sottotitolo'  : 'Un invito ad associazioni, gruppi civici e singole persone: raccontate il vostro lavoro, un progetto o una battaglia in corso.',
+  'meta_desc'    : 'PA Web TV apre uno spazio ad associazioni, gruppi civici e singole persone che lavorano per il bene comune. Apartitico, aperto a tutti: scriveteci.',
+  'card_cat'     : 'WEBTV',
+  'card_title'   : 'PA Web TV: uno spazio per chi lavora per il bene comune',
+  'card_desc'    : 'Associazioni, gruppi civici e singole persone: raccontate il vostro lavoro, un progetto o una battaglia in corso. Spazio apartitico, aperto a tutti.',
+  'ticker_emoji' : '\U0001F4FA',
+  'ticker_tema'  : 'WEBTV',
+  'ticker_testo' : 'PA Web TV apre uno spazio ad associazioni, gruppi civici e singole persone: raccontate il vostro lavoro',
+  'body'         : BODY_WEBTV_INVITO,
+}
+
+
+ART_ASSEMBLEA_AEA_OLD = {
   'slug'         : 'assemblea-autonomie-ambiente-13-novembre-2026.html',
   'autore'       : 'spanu',
   'data_iso'     : '2026-11-26',

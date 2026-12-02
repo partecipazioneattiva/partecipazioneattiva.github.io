@@ -1,6 +1,15 @@
 {
   "articoli": [
     {
+      "slug": "pa-web-tv-invito-a-tutti.html",
+      "titolo": "PA Web TV: uno spazio per chi lavora per il bene comune",
+      "tema": "📺 WebTV",
+      "tema_key": "webtv",
+      "data": "2026-12-02",
+      "img": "pa-web-tv-invito-a-tutti-anteprima.jpg",
+      "sommario": "PA Web TV apre uno spazio ad associazioni, gruppi civici e singole persone che lavorano per il bene comune. Apartitico, aperto a tutti: scriveteci."
+    },
+    {
       "slug": "assemblea-autonomie-ambiente-13-novembre-2026.html",
       "titolo": "V Assemblea di Autonomie e Ambiente: il resoconto e il video",
       "tema": "🤝 Incontri",
