@@ -1,6 +1,11 @@
 {
   "voci": [
     {
+      "emoji": "🗳️",
+      "tema": "DIRITTO DI VOTO",
+      "testo": "Voto fuori sede: cosa dice la legge 180/2026 e la nostra proposta per andare oltre durata e confini regionali"
+    },
+    {
       "emoji": "📺",
       "tema": "WEBTV",
       "testo": "PA Web TV apre uno spazio ad associazioni, gruppi civici e singole persone: raccontate il vostro lavoro"
@@ -34,11 +39,6 @@
       "emoji": "📋",
       "tema": "INIZIATIVE POPOLARI",
       "testo": "Spanu al Comitato Iniziative Popolari &mdash; le due proposte di PA contro la crisi dei partiti e l&rsquo;analfabetismo elettorale"
-    },
-    {
-      "emoji": "🏘️",
-      "tema": "TERRITORIO",
-      "testo": "Antonio Cristiano gira i quartieri della Municipalità 10: segnalagli il problema del tuo quartiere, va a vederlo e lo pubblica"
     }
   ]
 }
