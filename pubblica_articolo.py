@@ -2475,7 +2475,122 @@ BODY_WEBTV_INVITO = r'''<p>Tante persone si impegnano ogni giorno per il proprio
 <p><small>Illustrazioni e voce del video sono generate con l&rsquo;intelligenza artificiale. Voce: ElevenLabs.</small></p>'''
 
 
+BODY_VOTO_FUORI_SEDE = r'''<p><strong>Il diritto di voto è universale. Perché il suo esercizio deve essere condizionato?</strong></p>
+<p>La nuova legge sul voto fuori sede rappresenta un passo avanti, ma lascia aperta una questione fondamentale: è il cittadino che deve adattarsi alle esigenze organizzative dello Stato o è lo Stato che deve garantire al cittadino l&rsquo;effettivo esercizio dei suoi diritti?</p>
+<p>In questa pagina teniamo separate due cose: prima <strong>i fatti</strong>, cioè che cosa dice la legge, poi <strong>la posizione di Partecipazione Attiva</strong>, cioè la nostra opinione.</p>
+
+<style>.pa-fig{margin:32px 0}.pa-yt{width:100%;max-width:760px;margin:0 auto}.pa-yt button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;position:relative;line-height:0}.pa-yt img,.pa-yt iframe{width:100%;aspect-ratio:16/9;height:auto;display:block;border:0;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.12)}.pa-yt-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.pa-yt-play svg{width:78px;height:78px}.pa-yt button:hover .pa-yt-play svg,.pa-yt button:focus .pa-yt-play svg{width:88px;height:88px}.pa-fig figcaption{font-family:montserrat,sans-serif;font-size:.85em;color:#9c5b00;margin-top:14px;text-align:center;font-weight:700;max-width:620px;margin-left:auto;margin-right:auto;line-height:1.5}.pa-trascr{margin:26px auto 0;max-width:760px;border:1px solid #f0e6d3;border-radius:12px;padding:12px 16px;background:#fffdf8}.pa-trascr summary{font-family:montserrat,sans-serif;font-weight:700;color:#8a4e00;cursor:pointer}.pa-trascr-testo{margin-top:12px;font-size:.95em;line-height:1.75}.pa-cta{display:block;max-width:420px;margin:30px auto;text-align:center;background:#e07b00;color:#fff;font-family:montserrat,sans-serif;font-weight:700;padding:16px 22px;border-radius:12px;text-decoration:none}.pa-cta:hover{background:#c26a00}</style>
+<h2>Il video</h2>
+
+<div class="pa-fig">
+<div class="pa-yt" id="ytvoto">
+<button type="button" onclick="var d=document.getElementById('ytvoto');d.innerHTML='<iframe src=\'https://www.youtube-nocookie.com/embed/IPFxYoUiNqI?autoplay=1&amp;rel=0\' title=\'Voto fuori sede: i fatti e le proposte\' frameborder=\'0\' allow=\'accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture\' allowfullscreen></iframe>';return false;" aria-label="Guarda il video: Voto fuori sede, i fatti e le proposte">
+<img src="images/anteprime/voto-fuori-sede-poster.jpg" alt="Voto fuori sede: i fatti e le proposte &mdash; video di Partecipazione Attiva" width="1280" height="720" loading="lazy">
+<span class="pa-yt-play" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="rgba(0,0,0,.55)"/><path d="M9.5 7.5v9l7-4.5z" fill="#fff"/></svg></span>
+</button>
+</div>
+<figcaption>Voto fuori sede: i fatti e le proposte. Video di 5 minuti e 9 secondi, con voce e grafiche generate con l&rsquo;intelligenza artificiale (voce: ElevenLabs). Il filmato parte solo se lo apri tu.</figcaption>
+<details class="pa-trascr">
+  <summary>Trascrizione del video</summary>
+  <div class="pa-trascr-testo">
+    <p>Il diritto di voto è universale. Perché, per votare dove viviamo temporaneamente, devono contare la durata del soggiorno e il confine di una regione? La legge del nove ottobre duemilaventisei, la numero centottanta, è in vigore dal ventiquattro ottobre. Con l&rsquo;articolo otto, il voto fuori sede diventa una disciplina stabile. Vale per le elezioni politiche, le europee e i referendum abrogativi e costituzionali. L&rsquo;articolo otto non si applica alle elezioni regionali e comunali. Vediamo cosa dice, e dove secondo noi si può fare meglio.</p>
+    <p>Per votare fuori sede bisogna chiedere l&rsquo;iscrizione in un elenco del comune di temporaneo domicilio. Per studio o lavoro, il domicilio deve essere in una regione diversa da quella di iscrizione elettorale. La permanenza prevista deve durare almeno nove mesi. Chi ha già questi requisiti può fare domanda entro il trentuno dicembre, per le consultazioni dell&rsquo;anno successivo. Quindi, per le consultazioni del duemilaventisette, entro il trentuno dicembre duemilaventisei. Se la condizione di fuori sede si realizza dopo il trentuno dicembre, la domanda va fatta entro trenta giorni da quando si hanno i requisiti, e comunque non oltre il quarantacinquesimo giorno prima del voto. In questo caso vale per le consultazioni dell&rsquo;anno in corso. Alla domanda vanno allegate la copia di un documento di riconoscimento in corso di validità e la documentazione che attesta la condizione di fuori sede.</p>
+    <p>Per le cure documentate, il periodo di assistenza sanitaria o di trattamento deve durare almeno tre mesi e comprendere il giorno del voto. La struttura sanitaria deve trovarsi in una regione diversa da quella del comune nelle cui liste elettorali si è iscritti. Lo stesso vale per i caregiver familiari, e per i genitori o i familiari conviventi che accompagnano o assistono un minore in cura. In questi casi la domanda si può presentare fino al quarantacinquesimo giorno prima del voto. Se i requisiti mancano, si vota nel proprio comune di iscrizione.</p>
+    <p>Il comma dodici spiega anche quali liste e candidati trovi sulla scheda. Alle elezioni politiche, se sei iscritto nelle liste elettorali di Napoli e vieni ammesso al voto fuori sede a Milano, sulla scheda trovi le liste e i candidati della circoscrizione e del collegio cui appartiene Milano.</p>
+    <p>Fin qui, i fatti. Da qui, la posizione di Partecipazione Attiva. Non diciamo che la legge sia incostituzionale. Diciamo che si può fare di più.</p>
+    <p>Pensiamo a due lavoratori iscritti nelle liste elettorali di Napoli, domiciliati a Milano. Il primo ha una permanenza prevista di nove mesi. Il secondo, di otto. Stessa città, stessa distanza dal seggio, stessi diritti costituzionali. Il primo può chiedere di votare a Milano. Il secondo, no. Un contratto può durare otto mesi. Perché quel mese di differenza dovrebbe decidere dove puoi votare?</p>
+    <p>C&rsquo;è poi la questione dei confini regionali. Un elettore iscritto nelle liste di Torino è domiciliato a Cuneo, nella stessa regione. Per votare deve tornare a Torino. Un elettore iscritto nelle liste di Reggio Calabria, domiciliato a Messina, ha attraversato un confine regionale. Se ha gli altri requisiti, può chiedere di votare a Messina. Conta il confine amministrativo, non la distanza.</p>
+    <p>L&rsquo;articolo quarantotto dice che il voto è personale, eguale, libero e segreto. L&rsquo;articolo tre affida alla Repubblica il compito di rimuovere gli ostacoli economici e sociali alla partecipazione. Noi non mettiamo in discussione la segretezza, il controllo dell&rsquo;identità, il divieto di doppio voto. Garantite queste cose, perché non permettere di votare in un comune diverso, qualunque sia il motivo?</p>
+    <p>Non tutti quelli che non votano hanno scelto di non farlo. Quanti rinunciano per il lavoro, per le cure, per il costo di un viaggio? Non lo sappiamo con precisione. Ma l&rsquo;astensione voluta e l&rsquo;impedimento materiale non sono la stessa cosa.</p>
+    <p>Da qui si può partire. Superare le soglie di durata e il vincolo regionale. Prevedere procedure semplici per gli imprevisti e collegare in sicurezza gli uffici elettorali. L&rsquo;obiettivo è consentire a chi è fuori sede di votare dove si trova, qualunque sia il motivo del soggiorno. Alle elezioni, sulla scheda troverebbe le liste e i candidati della circoscrizione e del collegio del comune in cui è iscritto. Sono soluzioni da studiare, senza toccare le garanzie costituzionali.</p>
+    <p>Il diritto di voto appartiene al cittadino, non al comune in cui risiede. La partecipazione non può essere soltanto invocata. Deve essere resa possibile. Partecipazione Attiva, Movimento Popolare dei Cittadini Italiani. L&rsquo;articolo completo, con le fonti, è sul sito partecipazione attiva punto it.</p>
+  </div>
+</details>
+</div>
+
+<h2>I fatti: che cosa dice la legge</h2>
+<p>La <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-10-09;180" target="_blank" rel="noopener">legge 9 ottobre 2026, n. 180</a> (Gazzetta Ufficiale n. 235 del 9 ottobre 2026), in vigore dal 24 ottobre 2026, con l&rsquo;articolo 8 introduce in modo stabile la possibilit&agrave; di votare fuori sede per le elezioni politiche, per le europee e per i referendum previsti dagli articoli 75 e 138 della Costituzione (abrogativi e costituzionali). L&rsquo;articolo 8 non si applica alle elezioni regionali e comunali.</p>
+<p>Chi vuole votare fuori sede deve chiedere l&rsquo;iscrizione nell&rsquo;elenco degli elettori fuori sede del <strong>comune di temporaneo domicilio</strong>. I requisiti:</p>
+<ul>
+<li><strong>Studio o lavoro</strong> (comma 2): domicilio temporaneo in un comune di una regione diversa da quella in cui si trova il comune di iscrizione elettorale, con una permanenza prevista di almeno nove mesi.</li>
+<li><strong>Cure documentate</strong> (comma 4): assistenza sanitaria, terapia o trattamento medico per un periodo di almeno tre mesi, nel quale ricada la data della consultazione, presso una struttura sanitaria situata in una regione diversa da quella del comune nelle cui liste elettorali si &egrave; iscritti.</li>
+<li><strong>Caregiver familiari</strong> (comma 5): le stesse regole valgono per i caregiver familiari e per i genitori o i familiari conviventi che accompagnano o assistono un minore in cura, per un periodo di almeno tre mesi nel quale ricada la data della consultazione.</li>
+</ul>
+<p>Le scadenze:</p>
+<ul>
+<li><strong>Studio o lavoro</strong>: la domanda si presenta entro il 31 dicembre di ogni anno, per le consultazioni dell&rsquo;anno successivo. Chi ha gi&agrave; i requisiti, quindi, deve presentarla <strong>entro il 31 dicembre 2026</strong> per votare nel 2027 (comma 2).</li>
+<li><strong>Chi diventa fuori sede dopo il 31 dicembre</strong>: la domanda va fatta entro trenta giorni da quando si hanno i requisiti, e comunque non oltre il quarantacinquesimo giorno prima della consultazione; vale per le consultazioni dell&rsquo;anno in corso (comma 3).</li>
+<li><strong>Cure e caregiver</strong>: non oltre il quarantacinquesimo giorno prima della consultazione (commi 4 e 5).</li>
+</ul>
+<p>La domanda si presenta al comune di temporaneo domicilio, di persona o per via telematica, con la copia di un documento di riconoscimento in corso di validit&agrave; e la documentazione che attesta la condizione di elettore fuori sede (comma 6). Secondo la circolare del Ministero dell&rsquo;Interno, l&rsquo;iscrizione nell&rsquo;elenco ha durata annuale: chi vuole votare fuori sede anche l&rsquo;anno dopo deve presentare una nuova domanda nei termini. Se i requisiti mancano, si vota nel comune di iscrizione elettorale (comma 9).</p>
+<p>Il comma 12 dice anche quali liste e candidati si trovano sulla scheda: gli elettori fuori sede votano per le liste e i candidati della circoscrizione e del collegio in cui &egrave; situato il comune di temporaneo domicilio. Alle elezioni politiche, chi &egrave; iscritto nelle liste elettorali di Napoli e viene ammesso al voto fuori sede a Milano trova sulla scheda le liste e i candidati della circoscrizione e del collegio cui appartiene Milano.</p>
+
+<h2>La posizione di Partecipazione Attiva</h2>
+<p>Fin qui, i fatti. Da qui in poi &egrave; la nostra opinione. Non diciamo che la legge sia incostituzionale: diciamo che si pu&ograve; fare di pi&ugrave;. Accogliamo positivamente l&rsquo;introduzione stabile del voto fuori sede, una novit&agrave; attesa da anni, senza considerarla un punto di arrivo.</p>
+
+<h3>Ma perch&eacute; proprio nove mesi?</h3>
+<p>Immaginiamo due lavoratori, entrambi iscritti nelle liste elettorali di Napoli e temporaneamente domiciliati a Milano. Il primo ha una permanenza prevista di nove mesi, il secondo di otto. Lavorano nella stessa citt&agrave;, sostengono analoghe spese, affrontano le stesse difficolt&agrave; per rientrare nel comune di iscrizione e sono cittadini italiani titolari degli stessi diritti costituzionali. Eppure il primo pu&ograve; chiedere di votare a Milano, il secondo no.</p>
+<p>Quale differenza sostanziale giustifica questa disparit&agrave; nelle modalit&agrave; di esercizio del diritto di voto? Un contratto pu&ograve; durare otto mesi. Perch&eacute; quel mese di differenza dovrebbe decidere dove si pu&ograve; votare?</p>
+<p>Lo stesso ragionamento vale per un caregiver che assiste un familiare per due mesi anzich&eacute; tre, o per chi si trova improvvisamente a dover assistere una persona cara a poche settimane dalle elezioni. La malattia non rispetta le scadenze amministrative; le necessit&agrave; familiari non seguono il calendario elettorale.</p>
+
+<h3>Il paradosso dei confini regionali</h3>
+<p>Un&rsquo;altra questione riguarda l&rsquo;obbligo di trovarsi in una regione diversa da quella di iscrizione elettorale. Prendiamo due elettori: uno iscritto nelle liste di Torino e temporaneamente domiciliato a Cuneo, nella stessa regione; l&rsquo;altro iscritto nelle liste di Reggio Calabria e temporaneamente domiciliato a Messina. Il primo, che pure si trova lontano dal proprio comune, per votare deve tornare a Torino. Il secondo, se ha gli altri requisiti, pu&ograve; chiedere di votare a Messina, perch&eacute; ha attraversato un confine regionale.</p>
+<p>Non sono dunque la distanza, il costo del viaggio o la difficolt&agrave; di raggiungere il proprio seggio a determinare l&rsquo;accesso alla procedura, ma un confine amministrativo. &Egrave; davvero questo il criterio pi&ugrave; appropriato per agevolare l&rsquo;esercizio di un diritto costituzionale?</p>
+
+<h3>Prima viene il diritto, poi l&rsquo;organizzazione</h3>
+<p>L&rsquo;articolo 48 della Costituzione stabilisce: &laquo;Il voto &egrave; personale ed eguale, libero e segreto. Il suo esercizio &egrave; dovere civico&raquo;. L&rsquo;articolo 3 assegna inoltre alla Repubblica il compito di rimuovere gli ostacoli economici e sociali che limitano di fatto la libert&agrave; e l&rsquo;eguaglianza dei cittadini e impediscono il pieno sviluppo della persona umana e l&rsquo;effettiva partecipazione di tutti all&rsquo;organizzazione politica, economica e sociale del Paese. La questione, quindi, non riguarda soltanto la titolarit&agrave; formale di un diritto, ma le condizioni concrete che ne consentono l&rsquo;esercizio.</p>
+<p>Nessuno contesta la necessit&agrave; di garantire la segretezza del voto, impedire il doppio voto, verificare l&rsquo;identit&agrave; degli elettori e tutelare la regolarit&agrave; delle consultazioni: sono condizioni imprescindibili di qualsiasi sistema democratico. Ma una volta assicurate queste garanzie, perch&eacute; non studiare un sistema che permetta a ogni elettore italiano di votare anche in un comune diverso da quello di iscrizione, qualunque sia il motivo per cui si trova altrove?</p>
+
+<h3>Astensionismo: quanti non vogliono votare e quanti non riescono a farlo?</h3>
+<p>Da anni il dibattito pubblico si interroga sulla disaffezione dei cittadini verso la politica e le istituzioni. Ma siamo certi che tutti coloro che non si recano alle urne abbiano scelto di non votare? Quanti rinunciano per ragioni economiche, lavorative, familiari, sanitarie o per la difficolt&agrave; di affrontare un viaggio? Non conosciamo con precisione la dimensione di questo fenomeno, ma sarebbe un errore confondere l&rsquo;astensionismo voluto con quello determinato da impedimenti materiali. Prima di chiedere ai cittadini perch&eacute; non partecipano, sarebbe opportuno domandarsi che cosa abbia fatto lo Stato per metterli nelle condizioni di partecipare.</p>
+
+<h3>Una proposta per andare oltre</h3>
+<p>La nuova normativa dimostra che &egrave; possibile organizzare il voto fuori sede attraverso la collaborazione tra comuni, la verifica delle liste elettorali e il rilascio di attestazioni di ammissione al voto. Perch&eacute; non partire da questo sistema per costruire progressivamente una disciplina pi&ugrave; inclusiva? Si potrebbero valutare:</p>
+<ul>
+<li>il superamento dei requisiti legati alla durata del soggiorno;</li>
+<li>l&rsquo;eliminazione del vincolo dei confini regionali;</li>
+<li>la possibilit&agrave; di votare fuori sede indipendentemente dalle motivazioni personali;</li>
+<li>procedure semplificate per le situazioni impreviste;</li>
+<li>sistemi interoperabili tra gli uffici elettorali, con adeguate garanzie di sicurezza;</li>
+<li>la possibilit&agrave; per chi &egrave; fuori sede di votare dove si trova, qualunque sia il motivo del soggiorno, con le liste e i candidati della circoscrizione e del collegio del comune in cui &egrave; iscritto.</li>
+</ul>
+<p>Sono soluzioni da approfondire sotto il profilo giuridico, tecnico, organizzativo ed economico, senza compromettere le garanzie costituzionali del voto. L&rsquo;obiettivo deve essere rendere la partecipazione democratica sempre pi&ugrave; accessibile.</p>
+
+<h3>Una democrazia che va incontro ai cittadini</h3>
+<p>Come Partecipazione Attiva riteniamo che la qualit&agrave; di una democrazia non si misuri soltanto dalla presenza dei diritti nella Costituzione, ma dalla concreta possibilit&agrave; dei cittadini di esercitarli. Non chiediamo un trattamento privilegiato per alcune categorie: chiediamo che si lavori affinch&eacute; tutti i cittadini possano esercitare i propri diritti con pari opportunit&agrave;. La partecipazione non pu&ograve; essere soltanto invocata. Deve essere resa possibile. Il diritto di voto appartiene al cittadino, non al comune in cui risiede.</p>
+<p><em>Partecipazione Attiva &ndash; Movimento Popolare dei Cittadini Italiani</em></p>
+
+<h2>Fonti normative e istituzionali</h2>
+<ul>
+<li>Costituzione della Repubblica Italiana, articoli 3 e 48.</li>
+<li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-10-09;180" target="_blank" rel="noopener">Legge 9 ottobre 2026, n. 180, articolo 8</a> (Gazzetta Ufficiale, Serie Generale, n. 235 del 9 ottobre 2026).</li>
+<li><a href="https://dait.interno.gov.it/elezioni/circolari/circolare-dait-n65-del-15-ottobre-2026" target="_blank" rel="noopener">Ministero dell&rsquo;Interno, circolare DAIT n. 65 del 15 ottobre 2026</a>, con il modello di domanda di iscrizione nell&rsquo;elenco degli elettori fuori sede.</li>
+</ul>'''
+
+
 ART = {
+  'slug'         : 'voto-fuori-sede-legge-180-2026.html',
+  'autore'       : 'pa',
+  'data_iso'     : '2026-12-04',
+  'data_human'   : '4 dicembre 2026',
+  'data_badge'   : '4 DICEMBRE 2026',
+  'lettura_min'  : 6,
+  'categoria_hero': '\U0001F5F3\uFE0F Diritto di voto',
+  'og_image'     : 'images/anteprime/voto-fuori-sede-anteprima.jpg',
+  'h1'           : 'Voto fuori sede: i fatti e le proposte',
+  'sottotitolo'  : 'Che cosa dice l\u2019articolo 8 della legge 180/2026 e perch\u00e9, secondo Partecipazione Attiva, durata del soggiorno e confini regionali non dovrebbero decidere dove si vota.',
+  'meta_desc'    : 'Voto fuori sede, legge 180/2026, art. 8: requisiti, scadenze e scheda. La posizione di Partecipazione Attiva su durata del soggiorno e confini regionali.',
+  'card_cat'     : 'DIRITTO DI VOTO',
+  'card_title'   : 'Voto fuori sede: i fatti e le proposte',
+  'card_desc'    : 'Cosa dice la legge 180/2026, art. 8, e perch\u00e9 durata del soggiorno e confini regionali non dovrebbero decidere dove si vota.',
+  'ticker_emoji' : '\U0001F5F3\uFE0F',
+  'ticker_tema'  : 'DIRITTO DI VOTO',
+  'ticker_testo' : 'Voto fuori sede: cosa dice la legge 180/2026 e la nostra proposta per andare oltre durata e confini regionali',
+  'body'         : BODY_VOTO_FUORI_SEDE,
+}
+
+
+ART_WEBTV_INVITO_OLD = {
   'slug'         : 'pa-web-tv-invito-a-tutti.html',
   'autore'       : 'pa',
   'data_iso'     : '2026-12-02',
@@ -2919,7 +3034,7 @@ def main():
     aggiorna_index(a)
     print('OK index.html: card in cima + badge per-data')
     # controllo del RISULTATO come lo vede il visitatore (11/10/2026: card doppie nella home): se fallisce, ci si ferma qui
-    r = subprocess.run(['/opt/homebrew/bin/python3', BASE + 'controllo_home.py'], capture_output=True, text=True)
+    r = subprocess.run(['/opt/homebrew/bin/python3.14', BASE + 'controllo_home.py'], capture_output=True, text=True)
     assert r.returncode == 0, 'STOP: controllo_home.py ha trovato un difetto nella home:\n' + r.stdout[-600:] + r.stderr[-300:]
     print('OK controllo_home.py: home senza doppioni')
     print('OK ' + aggiorna_temi(a))
