@@ -2,6 +2,11 @@
   "voci": [
     {
       "emoji": "🗳️",
+      "tema": "LEGGE ELETTORALE",
+      "testo": "Una guida in parole semplici per capire la nuova legge elettorale, dal prof. Marco Ladu"
+    },
+    {
+      "emoji": "🗳️",
       "tema": "DIRITTO DI VOTO",
       "testo": "Voto fuori sede: cosa dice la legge 180/2026 e la nostra proposta per andare oltre durata e confini regionali"
     },
@@ -34,11 +39,6 @@
       "emoji": "🗳️",
       "tema": "STABILICUM",
       "testo": "Dalla parte della Costituzione: il convegno di Milano contro la nuova legge elettorale"
-    },
-    {
-      "emoji": "📋",
-      "tema": "INIZIATIVE POPOLARI",
-      "testo": "Spanu al Comitato Iniziative Popolari &mdash; le due proposte di PA contro la crisi dei partiti e l&rsquo;analfabetismo elettorale"
     }
   ]
 }

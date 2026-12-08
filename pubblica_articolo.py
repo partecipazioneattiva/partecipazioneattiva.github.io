@@ -2568,7 +2568,49 @@ BODY_VOTO_FUORI_SEDE = r'''<p><strong>Il diritto di voto è universale. Perché 
 </ul>'''
 
 
+BODY_GUIDA_LADU = r'''<p><strong>Segnaliamo una guida in parole semplici sulla nuova legge elettorale, scritta dal prof. Marco Ladu per Libertà e Giustizia.</strong></p>
+<p>Lo scorso 27 ottobre Partecipazione Attiva, su invito del prof. Marco Ladu, ha partecipato al dibattito pubblico sul tema <em>«L’attacco alle democrazie costituzionali e la deriva autoritaria nel mondo contemporaneo»</em>, promosso da Libertà e Giustizia – Osservatorio Autoritarismo e dall’Università di Brescia.</p>
+
+<h2>Chi è Marco Ladu</h2>
+<p>Marco Ladu è professore associato di diritto costituzionale e pubblico presso l’Università eCampus. Si occupa di forma di governo, democrazia rappresentativa e trasformazioni dei sistemi politici.</p>
+<p>Nel suo intervento al dibattito di Brescia, pubblicato da Libertà e Giustizia con il titolo <a href="https://www.libertaegiustizia.it/2026/11/04/il-premierato-di-fatto-tra-legge-elettorale-e-organi-di-garanzia-in-difficolta/" target="_blank" rel="noopener">«La forza conformativa della legge elettorale: perché rischiamo un “premierato di fatto”»</a>, sostiene che le regole elettorali possono incidere sugli equilibri costituzionali e concentrare il potere politico.</p>
+
+<h2>La guida</h2>
+<p><em>«Conoscere le regole della democrazia. Una guida per capire la nuova legge elettorale»</em> è la prima uscita della collana «Guide per capire» di Libertà e Giustizia. È dedicata alla legge 9 ottobre 2026, n. 180, il cosiddetto Stabilicum o Melonellum, e ai rischi che secondo l’autore e l’associazione può presentare per la democrazia costituzionale.</p>
+<p>Con un linguaggio piano, esempi concreti e schemi grafici, la guida parte da tre domande:</p>
+<ul>
+<li>a che cosa serve una legge elettorale;</li>
+<li>attraverso quali meccanismi i voti diventano seggi in Parlamento;</li>
+<li>perché, a parità di voti, regole diverse possono dare un Parlamento molto diverso.</li>
+</ul>
+<p>Illustra poi le principali novità della legge: il premio di maggioranza, le soglie di sbarramento, la reintroduzione delle preferenze e i suoi limiti, le condizioni di accesso alla competizione elettorale e l’indicazione obbligatoria della persona proposta per la guida del Governo.</p>
+<p><strong>Conoscere le regole della democrazia è il primo passo per difenderla.</strong> Vi invitiamo a leggere la guida e, se volete, a farla circolare.</p>
+<p>👉 <a href="https://www.libertaegiustizia.it/2026/12/04/conoscere-le-regole-della-democrazia-una-guida-per-capire-la-nuova-legge-elettorale/" target="_blank" rel="noopener"><strong>Leggi e scarica la guida sul sito di Libertà e Giustizia</strong></a></p>
+<p><small>Fonte: Marco Ladu, «Conoscere le regole della democrazia. Una guida per capire la nuova legge elettorale», Libertà e Giustizia, 4 dicembre 2026. Le valutazioni sulla legge sono dell’autore e dell’associazione; la segnalazione è di Luigi Spanu, portavoce di Partecipazione Attiva.</small></p>'''
+
 ART = {
+  'slug'         : 'guida-legge-elettorale-ladu-liberta-e-giustizia.html',
+  'autore'       : 'spanu',
+  'data_iso'     : '2026-12-08',
+  'data_human'   : '8 dicembre 2026',
+  'data_badge'   : '8 DICEMBRE 2026',
+  'lettura_min'  : 2,
+  'categoria_hero': '\U0001F5F3\uFE0F Legge elettorale',
+  'og_image'     : 'images/anteprime/guida-legge-elettorale-ladu-anteprima.jpg',
+  'h1'           : 'Legge elettorale: una guida per capire le regole',
+  'sottotitolo'  : 'La guida del prof. Marco Ladu per Libert\u00e0 e Giustizia sulla legge 180/2026, in parole semplici.',
+  'meta_desc'    : 'La guida del prof. Marco Ladu per Libert\u00e0 e Giustizia spiega in parole semplici la nuova legge elettorale, legge 9 ottobre 2026, n. 180.',
+  'card_cat'     : 'LEGGE ELETTORALE',
+  'card_title'   : 'Legge elettorale: una guida per capire le regole',
+  'card_desc'    : 'La guida del prof. Marco Ladu per Libert\u00e0 e Giustizia sulla nuova legge elettorale, segnalata da Luigi Spanu.',
+  'ticker_emoji' : '\U0001F5F3\uFE0F',
+  'ticker_tema'  : 'LEGGE ELETTORALE',
+  'ticker_testo' : 'Una guida in parole semplici per capire la nuova legge elettorale, dal prof. Marco Ladu',
+  'body'         : BODY_GUIDA_LADU,
+}
+
+
+ART_VOTO_FUORI_SEDE_OLD = {
   'slug'         : 'voto-fuori-sede-legge-180-2026.html',
   'autore'       : 'pa',
   'data_iso'     : '2026-12-04',
