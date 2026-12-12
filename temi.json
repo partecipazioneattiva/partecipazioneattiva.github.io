@@ -1,6 +1,11 @@
 {
   "voci": [
     {
+      "emoji": "💧",
+      "tema": "ACQUA DI NAPOLI",
+      "testo": "L’acqua di Napoli resta pubblica? Prima del voto del 14 dicembre, le garanzie vanno scritte"
+    },
+    {
       "emoji": "🗳️",
       "tema": "LEGGE ELETTORALE",
       "testo": "Una guida in parole semplici per capire la nuova legge elettorale, dal prof. Marco Ladu"
@@ -34,11 +39,6 @@
       "emoji": "🐝",
       "tema": "CONTROLLO CIVICO",
       "testo": "Anche con la migliore legge elettorale, chi controlla davvero il potere? La proposta APE"
-    },
-    {
-      "emoji": "🗳️",
-      "tema": "STABILICUM",
-      "testo": "Dalla parte della Costituzione: il convegno di Milano contro la nuova legge elettorale"
     }
   ]
 }

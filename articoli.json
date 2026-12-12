@@ -1,12 +1,21 @@
 {
   "articoli": [
     {
+      "slug": "acqua-napoli-resta-pubblica.html",
+      "titolo": "L’acqua di Napoli resta pubblica?",
+      "tema": "💧 Insieme per Napoli",
+      "tema_key": "insieme per napoli",
+      "data": "2026-12-12",
+      "img": "acqua-napoli-anteprima.jpg",
+      "sommario": "Il 14 dicembre Napoli vota su ABC: da azienda speciale a S.p.A. Benefit. Partecipazione Attiva chiede le garanzie scritte prima del voto."
+    },
+    {
       "slug": "guida-legge-elettorale-ladu-liberta-e-giustizia.html",
       "titolo": "Legge elettorale: una guida per capire le regole",
       "tema": "🗳️ Legge elettorale",
       "tema_key": "legge elettorale",
       "data": "2026-12-08",
-      "img": "guida-legge-elettorale-ladu-anteprima.jpg",
+      "img": "guida-legge-elettorale-ladu-liberta-e-giustizia-anteprima.jpg",
       "sommario": "La guida del prof. Marco Ladu per Libertà e Giustizia spiega in parole semplici la nuova legge elettorale, legge 9 ottobre 2026, n. 180."
     },
     {
