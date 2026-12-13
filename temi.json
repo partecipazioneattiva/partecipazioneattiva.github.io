@@ -1,6 +1,11 @@
 {
   "voci": [
     {
+      "emoji": "⚖️",
+      "tema": "NOMINE PUBBLICHE",
+      "testo": "Nomine pubbliche senza concorso? La proposta di Partecipazione Attiva per un Registro Nazionale e la riforma dell’Art. 97"
+    },
+    {
       "emoji": "💧",
       "tema": "ACQUA DI NAPOLI",
       "testo": "L’acqua di Napoli resta pubblica? Prima del voto del 14 dicembre, le garanzie vanno scritte"
@@ -34,11 +39,6 @@
       "emoji": "🐝",
       "tema": "PROGETTO APE",
       "testo": "Legge elettorale firmata: dopo il voto, quale voce hanno i cittadini? La proposta APE"
-    },
-    {
-      "emoji": "🐝",
-      "tema": "CONTROLLO CIVICO",
-      "testo": "Anche con la migliore legge elettorale, chi controlla davvero il potere? La proposta APE"
     }
   ]
 }
