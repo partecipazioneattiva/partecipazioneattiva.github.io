@@ -1,6 +1,15 @@
 {
   "articoli": [
     {
+      "slug": "rai-denuncia-commissione-europea-emfa.html",
+      "titolo": "RAI e EMFA: denuncia alla Commissione UE",
+      "tema": "📺 Informazione e Democrazia",
+      "tema_key": "informazione e democrazia",
+      "data": "2026-12-20",
+      "img": "rai-emfa-denuncia-anteprima.jpg",
+      "sommario": "Partecipazione Attiva e Autonomie e Ambiente denunciano alla Commissione UE la mancata applicazione dell’art. 5 dell’EMFA alla RAI. Le tre contestazio"
+    },
+    {
       "slug": "nomine-pubbliche-senza-concorso.html",
       "titolo": "Nomine pubbliche senza concorso?",
       "tema": "⚖️ Istituzioni e Trasparenza",
