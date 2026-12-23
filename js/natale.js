@@ -25,6 +25,9 @@
      '.natale-musica{position:fixed;left:16px;bottom:84px;z-index:9100;box-shadow:0 0 22px rgba(233,205,139,.4);padding:10px 18px;border:1px solid rgba(233,205,139,.6);border-radius:30px;background:rgba(5,9,20,.88);color:'+ORO+';font:600 11px Montserrat,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}'+
      '.natale-musica.in-testata{position:static;width:42px;height:42px;flex:0 0 42px;margin-left:10px;padding:0;box-sizing:border-box;border:2px solid #e8900a;border-radius:50%;background:#fff;color:#9c5b00;box-shadow:none;font-size:18px;letter-spacing:0;display:flex;align-items:center;justify-content:center}'+
      '@media (max-width:800px){.natale-musica.in-testata{margin-left:auto}.natale-musica.in-testata+.pa-cerca-btn{margin-left:8px!important}}'+
+     '.natale-scelta{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:100001;box-sizing:border-box;width:max-content;max-width:calc(100vw - 24px);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;padding:14px 20px;border:2px solid '+ORO+';border-radius:18px;background:#fff;color:#2b1a00;box-shadow:0 12px 40px rgba(0,0,0,.45);font:500 16px/1.4 Montserrat,system-ui,sans-serif}'+
+     '.natale-scelta p{margin:0}.natale-scelta button{cursor:pointer;min-height:44px;padding:10px 20px;border-radius:30px;font:700 15px Montserrat,system-ui,sans-serif}'+
+     '.natale-scelta .si{border:0;background:#188038;color:#fff}.natale-scelta .no{border:1px solid #b9b2a5;background:#fff;color:#5a5348}'+
      '.natale-striscia{height:3px;background:linear-gradient(90deg,transparent,'+ORO+',transparent)}'+
      '@media (max-width:800px){.natale{height:800px}.natale-testo{left:24px;right:24px;top:100px;transform:none;text-align:center}'+
        '.natale-testo i{margin:0 auto 14px}.natale-testo .sopra{margin-bottom:10px;font-size:10px}.natale-testo .titolo{margin-bottom:12px}.natale-testo p{font-size:17px;line-height:1.55}.natale-musica{padding:9px 13px}}'+
@@ -60,13 +63,19 @@
       else { audio.muted=!audio.muted; scritta(); }
     });
     ['play','pause','ended'].forEach(function(e){ audio.addEventListener(e,scritta); });
-    var GESTI=['pointerdown','pointerup','keydown','touchend','click'];
-    function smetti(){ GESTI.forEach(function(g){ document.removeEventListener(g,alGesto,true); }); }
-    function alGesto(e){ if(e.target!==b) parti().then(smetti).catch(function(){}); }
-    audio.addEventListener('play',smetti);
+    var riquadro=null;
+    function togli(){ if(riquadro){ riquadro.remove(); riquadro=null; } }
+    function scelta(){
+      riquadro=document.createElement('div'); riquadro.className='natale-scelta'; riquadro.setAttribute('role','dialog'); riquadro.setAttribute('aria-label','Musica di Natale'); riquadro.setAttribute('data-pagefind-ignore','');
+      riquadro.innerHTML='<p>\uD83C\uDF84 <b>Buon Natale!</b> Vuoi la musica?</p><button type="button" class="si">\u266A Sì, avvia</button><button type="button" class="no">No, grazie</button>';
+      document.body.appendChild(riquadro);
+      riquadro.querySelector('.si').addEventListener('click',function(){ parti().catch(function(){}); togli(); });
+      riquadro.querySelector('.no').addEventListener('click',function(){ memoria.scrivi('nataleSentita','1'); togli(); });
+    }
+    audio.addEventListener('play',togli);
     scritta();
     if(!memoria.leggi('nataleSentita')){
-      parti().catch(function(){ GESTI.forEach(function(g){ document.addEventListener(g,alGesto,true); }); });
+      parti().catch(function(){ scelta(); });
     }
   }
 
