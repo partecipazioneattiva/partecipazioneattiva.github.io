@@ -174,7 +174,8 @@
   var giu = false, soglia = 60, fermo = false;
   function guarda(){
     fermo = false;
-    var ora = (window.scrollY || document.documentElement.scrollTop) > soglia;
+    var y = window.scrollY || document.documentElement.scrollTop;
+    var ora = giu ? y > 10 : y > 130;
     if (ora !== giu) { giu = ora; b.classList.toggle('pa-compatta', ora); }
   }
   window.addEventListener('scroll', function(){
